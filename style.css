@@ -1,0 +1,78 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  padding:15px 40px;
+  background:#0f172a;
+}
+
+.navbar h2{
+  color:#38bdf8;
+}
+
+.navbar ul{
+  display:flex;
+  list-style:none;
+}
+
+.navbar li{
+  margin-left:20px;
+}
+
+.navbar a{
+  color:white;
+  text-decoration:none;
+}
+
+.hero{
+  height:70vh;
+  background:linear-gradient(rgba(15,23,42,0.9), rgba(15,23,42,0.9)),
+             url("https://picsum.photos/1200/800?tech") center/cover;
+  display:flex;
+  align-items:center;
+  padding-left:60px;
+}
+
+.hero-text{
+  color:white;
+}
+
+.hero-text h1{
+  font-size:46px;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:15px;
+  padding:10px 22px;
+  background:#38bdf8;
+  color:black;
+  text-decoration:none;
+}
+
+.features{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  padding:40px;
+  background:#020617;
+  color:white;
+}
+
+.box{
+  padding:20px 30px;
+  border:1px solid #38bdf8;
+}
+
+.footer{
+  background:black;
+  color:white;
+  text-align:center;
+  padding:12px;
+}
